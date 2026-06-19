@@ -1,0 +1,42 @@
+/* Custom Aesthetic Modifications */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #faf8f5; /* Light cream tone for beauty look */
+    color: #2b2b2b;
+}
+
+/* Custom CSS Hero Background setup */
+.hero-section {
+    background: linear-gradient(rgba(255, 255, 255, 0.4), rgba(255, 255, 255, 0.4)), 
+                url('https://images.unsplash.com/photo-1556228720-195a672e8a03?auto=format&fit=crop&w=1200&q=80') no-repeat center center/cover;
+    height: 60vh;
+    border-bottom: 1px solid #eae5df;
+}
+
+.hero-content {
+    background-color: rgba(255, 255, 255, 0.85);
+    backdrop-filter: blur(5px);
+    border: 1px solid rgba(234, 229, 223, 0.5);
+}
+
+/* Minimalist Card Design Layout placeholders */
+.product-image-placeholder {
+    background-color: #f3ece3;
+    height: 180px;
+    border-radius: 4px;
+    font-size: 3.5rem;
+}
+
+.card {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Interactive hover micro-interaction */
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 16px rgba(0,0,0,0.08) !important;
+}
+
+.text-primary {
+    color: #8c7863 !important; /* Sage/Earth tone text highlight */
+}
